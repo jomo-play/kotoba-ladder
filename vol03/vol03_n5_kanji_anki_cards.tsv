@@ -1,0 +1,103 @@
+#separator:tab
+#html:false
+#columns:Front	Back	Unit	Tags
+一	one - イチ (ichi); ひと(つ) (hito(tsu))	Unit 1	kanji
+二	two - ニ (ni); ふた(つ) (futa(tsu))	Unit 1	kanji
+三	three - サン (san); みっ(つ) (mit(tsu))	Unit 1	kanji
+四	four - シ (shi); よ (yo); よっ(つ) (yot(tsu))	Unit 1	kanji
+五	five - ゴ (go); いつ(つ) (itsu(tsu))	Unit 1	kanji
+六	six - ロク (roku); むっ(つ) (mut(tsu))	Unit 2	kanji
+七	seven - シチ (shichi); なな(つ) (nana(tsu)); なの (nano)	Unit 2	kanji
+八	eight - ハチ (hachi); やっ(つ) (yat(tsu)); よう (you)	Unit 2	kanji
+九	nine - キュウ (kyuu); ク (ku); ここの(つ) (kokono(tsu))	Unit 2	kanji
+十	ten - ジュウ (juu); とお (too)	Unit 2	kanji
+百	hundred - ヒャク (hyaku)	Unit 3	kanji
+千	thousand - セン (sen)	Unit 3	kanji
+円	yen; circle - エン (en)	Unit 3	kanji
+分	minute; part - ブン (bun); フン (fun); わ(かる) (wa(karu))	Unit 3	kanji
+半	half - ハン (han)	Unit 3	kanji
+日	sun; day - ニチ (nichi); ジツ (jitsu); ひ (hi); か (ka)	Unit 4	kanji
+月	moon; month - ゲツ (getsu); ガツ (gatsu); つき (tsuki)	Unit 4	kanji
+火	fire - カ (ka); ひ (hi)	Unit 4	kanji
+水	water - スイ (sui); みず (mizu)	Unit 4	kanji
+木	tree; wood - モク (moku); ボク (boku); き (ki)	Unit 4	kanji
+金	gold; money - キン (kin); かね (kane)	Unit 5	kanji
+土	earth; soil - ド (do); つち (tsuchi)	Unit 5	kanji
+年	year - ネン (nen); とし (toshi)	Unit 5	kanji
+週	week - シュウ (shuu)	Unit 5	kanji
+毎	every - マイ (mai)	Unit 5	kanji
+今	now; this - コン (kon); いま (ima)	Unit 6	kanji
+午	noon - ゴ (go)	Unit 6	kanji
+前	before; front - ゼン (zen); まえ (mae)	Unit 6	kanji
+後	after; behind - ゴ (go); あと (ato); うし(ろ) (ushi(ro))	Unit 6	kanji
+間	between; interval - カン (kan)	Unit 6	kanji
+時	time; hour - ジ (ji); とき (toki)	Unit 7	kanji
+先	previous; ahead - セン (sen); さき (saki)	Unit 7	kanji
+何	what - なに (nani); なん (nan)	Unit 7	kanji
+来	come - ライ (rai); く(る) (ku(ru)); き (ki); こ (ko)	Unit 7	kanji
+休	rest; day off - キュウ (kyuu); やす(む) (yasu(mu))	Unit 7	kanji
+山	mountain - サン (san); やま (yama)	Unit 8	kanji
+川	river - かわ (kawa)	Unit 8	kanji
+天	heaven; sky - テン (ten)	Unit 8	kanji
+雨	rain - ウ (u); あめ (ame)	Unit 8	kanji
+空	sky; empty - クウ (kuu); そら (sora); から (kara)	Unit 8	kanji
+東	east - トウ (tou); ひがし (higashi)	Unit 9	kanji
+西	west - サイ (sai); にし (nishi)	Unit 9	kanji
+南	south - ナン (nan); みなみ (minami)	Unit 9	kanji
+北	north - ホク (hoku); きた (kita)	Unit 9	kanji
+外	outside - ガイ (gai); そと (soto)	Unit 9	kanji
+上	above; up - ジョウ (jou); うえ (ue); のぼ(る) (nobo(ru))	Unit 10	kanji
+下	below; down - ゲ (ge); した (shita)	Unit 10	kanji
+左	left - サ (sa); ひだり (hidari)	Unit 10	kanji
+右	right - ユウ (yuu); みぎ (migi)	Unit 10	kanji
+中	middle; inside - チュウ (chuu); なか (naka)	Unit 10	kanji
+人	person - ジン (jin); ニン (nin); ひと (hito)	Unit 11	kanji
+男	man; male - ダン (dan); おとこ (otoko)	Unit 11	kanji
+女	woman; female - ジョ (jo); おんな (onna)	Unit 11	kanji
+子	child - シ (shi); こ (ko)	Unit 11	kanji
+友	friend - ユウ (yuu); とも (tomo)	Unit 11	kanji
+父	father - フ (fu); ちち (chichi)	Unit 12	kanji
+母	mother - ボ (bo); はは (haha)	Unit 12	kanji
+生	life; birth - セイ (sei); う(まれる) (u(mareru))	Unit 12	kanji
+学	study; learning - ガク (gaku); まな(ぶ) (mana(bu))	Unit 12	kanji
+名	name - メイ (mei); ミョウ (myou); な (na)	Unit 12	kanji
+目	eye - め (me)	Unit 13	kanji
+口	mouth - コウ (kou); くち (kuchi)	Unit 13	kanji
+手	hand - シュ (shu); て (te)	Unit 13	kanji
+足	foot; leg - ソク (soku); あし (ashi); た(りる) (ta(riru))	Unit 13	kanji
+立	stand - リツ (ritsu); た(つ) (ta(tsu))	Unit 13	kanji
+国	country - コク (koku); くに (kuni)	Unit 14	kanji
+校	school - コウ (kou)	Unit 14	kanji
+店	shop - テン (ten); みせ (mise)	Unit 14	kanji
+駅	station - エキ (eki)	Unit 14	kanji
+道	road; way - ドウ (dou); みち (michi)	Unit 14	kanji
+本	book; origin - ホン (hon)	Unit 15	kanji
+車	car - シャ (sha); くるま (kuruma)	Unit 15	kanji
+電	electricity - デン (den)	Unit 15	kanji
+語	language; word - ゴ (go)	Unit 15	kanji
+気	spirit; mood - キ (ki)	Unit 15	kanji
+行	go - ギョウ (gyou); い(く) (i(ku))	Unit 16	kanji
+見	see; look - ケン (ken); み(る) (mi(ru)); み(せる) (mi(seru))	Unit 16	kanji
+聞	hear; ask - ブン (bun); き(く) (ki(ku))	Unit 16	kanji
+言	say; word - ゲン (gen); い(う) (i(u)); こと (koto)	Unit 16	kanji
+話	talk; speak - ワ (wa); はな(す) (hana(su)); はなし (hanashi)	Unit 16	kanji
+読	read - ドク (doku); よ(む) (yo(mu))	Unit 17	kanji
+書	write - ショ (sho); か(く) (ka(ku))	Unit 17	kanji
+買	buy - か(う) (ka(u))	Unit 17	kanji
+食	eat; food - ショク (shoku); た(べる) (ta(beru))	Unit 17	kanji
+飲	drink - イン (in); の(む) (no(mu))	Unit 17	kanji
+大	big; large - ダイ (dai); タイ (tai); おお(きい) (oo(kii))	Unit 18	kanji
+小	small; little - ショウ (shou); ちい(さい) (chii(sai)); お (o)	Unit 18	kanji
+多	many; much - タ (ta); おお(い) (oo(i))	Unit 18	kanji
+少	few; a little - ショウ (shou); すく(ない) (suku(nai)); すこ(し) (suko(shi))	Unit 18	kanji
+長	long; chief - チョウ (chou); なが(い) (naga(i))	Unit 18	kanji
+高	high; expensive - コウ (kou); たか(い) (taka(i))	Unit 19	kanji
+安	cheap; inexpensive - やす(い) (yasu(i))	Unit 19	kanji
+新	new - シン (shin); あたら(しい) (atara(shii))	Unit 19	kanji
+古	old - コ (ko); ふる(い) (furu(i))	Unit 19	kanji
+白	white - ハク (haku); しろ(い) (shiro(i)); しろ (shiro)	Unit 19	kanji
+入	enter; put in - ニュウ (nyuu); はい(る) (hai(ru)); い(る) (i(ru))	Unit 20	kanji
+出	exit; go out - シュツ (shutsu); で(る) (de(ru)); だ(す) (da(su))	Unit 20	kanji
+花	flower - はな (hana)	Unit 20	kanji
+会	meet; association - カイ (kai); あ(う) (a(u))	Unit 20	kanji
+社	company; shrine - シャ (sha)	Unit 20	kanji

@@ -1,0 +1,48 @@
+#separator:tab
+#html:false
+#columns:Front	Back	Chapter	Tags
+〜てもいい	May I ...? / You may ... (permission)	Chapter 1	grammar
+〜てはいけない	You are not allowed to ...; Do not ...	Chapter 1	grammar
+〜なければならない	have to ...; need to ...	Chapter 1	grammar
+〜なくてもいい	do not have to ...	Chapter 1	grammar
+〜ないでください	Please do not ...	Chapter 1	grammar
+〜たことがある	have done ... (experience)	Chapter 2	grammar
+〜ていく・〜てくる	take / bring; go on ...; come to ...	Chapter 2	grammar
+〜てある	has been done (and stays that way)	Chapter 2	grammar
+〜ておく	do in advance; leave as it is	Chapter 2	grammar
+〜てしまう	finish doing; do by mistake	Chapter 2	grammar
+〜える・〜られる (potential)	can do (ability and possibility)	Chapter 3	grammar
+〜ことができる	can do; be able to	Chapter 3	grammar
+〜られる (passive)	is done to ...	Chapter 3	grammar
+〜させる (causative)	make / let someone do	Chapter 3	grammar
+〜させてください	please let me ...	Chapter 3	grammar
+〜てあげる	do something for someone	Chapter 4	grammar
+〜てくれる	someone does something for me	Chapter 4	grammar
+〜てもらう	receive the favor of ...	Chapter 4	grammar
+〜ていただけませんか	could you please ... (polite request)	Chapter 4	grammar
+〜てみる	try doing	Chapter 4	grammar
+〜と思(おも)う	I think that ...	Chapter 5	grammar
+〜と言(い)う	say that ...	Chapter 5	grammar
+〜かもしれない	might ...; maybe ...	Chapter 5	grammar
+〜でしょう	probably ...; right?	Chapter 5	grammar
+〜そうだ (looks)	looks ...; seems about to ...	Chapter 5	grammar
+〜たら	if ...; when ...	Chapter 6	grammar
+〜ば	if ...; as long as ...	Chapter 6	grammar
+〜と	when ..., (then) ...; whenever ...	Chapter 6	grammar
+〜ので	because ...; since ...	Chapter 6	grammar
+〜ために	in order to ...; for ...	Chapter 6	grammar
+〜ように	so that ...; in order to ...	Chapter 7	grammar
+〜ようになる	come to ...; have started to ...	Chapter 7	grammar
+〜ことにする	decide to ...	Chapter 7	grammar
+〜ことになる	it has been decided that ...; it turns out that ...	Chapter 7	grammar
+〜すぎる	too much; too ...	Chapter 7	grammar
+〜ながら	while doing ...	Chapter 8	grammar
+〜たり〜たりする	do things such as ... and ...	Chapter 8	grammar
+〜とき	when ...; at the time of ...	Chapter 8	grammar
+〜まえに・〜あとで	before ...; after ...	Chapter 8	grammar
+〜あいだ(に)	while ...; during ...	Chapter 8	grammar
+お〜になる	honorific form (the other person acts)	Chapter 9	grammar
+お〜する	humble form (I act for you)	Chapter 9	grammar
+〜そうだ (hearsay)	I heard that ...	Chapter 9	grammar
+〜はずだ	should be ...; it is expected that ...	Chapter 9	grammar
+〜ばかり	only ...; just did ...	Chapter 9	grammar

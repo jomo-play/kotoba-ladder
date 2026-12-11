@@ -1,0 +1,504 @@
+#separator:tab
+#html:false
+#tags column:4
+#columns:Word	Reading	Meaning	Tags
+赤ちゃん	あかちゃん	baby	vol02_n4_vocab unit01
+息子	むすこ	son (own)	vol02_n4_vocab unit01
+娘	むすめ	daughter (own)	vol02_n4_vocab unit01
+夫	おっと	husband (own)	vol02_n4_vocab unit01
+妻	つま	wife (own)	vol02_n4_vocab unit01
+祖父	そふ	grandfather (own)	vol02_n4_vocab unit01
+祖母	そぼ	grandmother (own)	vol02_n4_vocab unit01
+親	おや	parent	vol02_n4_vocab unit01
+ご主人	ごしゅじん	husband (someone else's)	vol02_n4_vocab unit01
+お子さん	おこさん	child (someone else's)	vol02_n4_vocab unit01
+僕	ぼく	I (used by men)	vol02_n4_vocab unit02
+君	きみ	you (to a friend or junior)	vol02_n4_vocab unit02
+彼女	かのじょ	she; girlfriend	vol02_n4_vocab unit02
+彼ら	かれら	they (people)	vol02_n4_vocab unit02
+皆	みな	everyone; all	vol02_n4_vocab unit02
+客	きゃく	guest; customer	vol02_n4_vocab unit02
+先輩	せんぱい	senior (at school or work)	vol02_n4_vocab unit02
+女性	じょせい	woman	vol02_n4_vocab unit02
+男性	だんせい	man	vol02_n4_vocab unit02
+市民	しみん	citizen	vol02_n4_vocab unit02
+悲しい	かなしい	sad	vol02_n4_vocab unit03
+寂しい	さびしい	lonely	vol02_n4_vocab unit03
+怖い	こわい	scary; afraid	vol02_n4_vocab unit03
+恥ずかしい	はずかしい	embarrassed; shy	vol02_n4_vocab unit03
+嬉しい	うれしい	glad; happy	vol02_n4_vocab unit03
+驚く	おどろく	to be surprised	vol02_n4_vocab unit03
+喜ぶ	よろこぶ	to be delighted	vol02_n4_vocab unit03
+怒る	おこる	to get angry	vol02_n4_vocab unit03
+笑う	わらう	to laugh; to smile	vol02_n4_vocab unit03
+安心	あんしん	relief; peace of mind	vol02_n4_vocab unit03
+気持ち	きもち	feeling	vol02_n4_vocab unit04
+気分	きぶん	mood; how one feels	vol02_n4_vocab unit04
+心	こころ	heart; mind	vol02_n4_vocab unit04
+夢	ゆめ	dream	vol02_n4_vocab unit04
+残念	ざんねん	too bad; regrettable	vol02_n4_vocab unit04
+親切	しんせつ	kind	vol02_n4_vocab unit04
+丁寧	ていねい	polite; careful	vol02_n4_vocab unit04
+真面目	まじめ	serious; honest	vol02_n4_vocab unit04
+熱心	ねっしん	eager; enthusiastic	vol02_n4_vocab unit04
+心配	しんぱい	worry	vol02_n4_vocab unit04
+約束	やくそく	promise; appointment	vol02_n4_vocab unit05
+相談	そうだん	consultation; talking over	vol02_n4_vocab unit05
+紹介	しょうかい	introduction	vol02_n4_vocab unit05
+招待	しょうたい	invitation	vol02_n4_vocab unit05
+返事	へんじ	reply	vol02_n4_vocab unit05
+連絡	れんらく	contact; getting in touch	vol02_n4_vocab unit05
+意見	いけん	opinion	vol02_n4_vocab unit05
+説明	せつめい	explanation	vol02_n4_vocab unit05
+謝る	あやまる	to apologize	vol02_n4_vocab unit05
+褒める	ほめる	to praise	vol02_n4_vocab unit05
+数学	すうがく	mathematics	vol02_n4_vocab unit06
+科学	かがく	science	vol02_n4_vocab unit06
+医学	いがく	medicine (as a study)	vol02_n4_vocab unit06
+文学	ぶんがく	literature	vol02_n4_vocab unit06
+歴史	れきし	history	vol02_n4_vocab unit06
+地理	ちり	geography	vol02_n4_vocab unit06
+文法	ぶんぽう	grammar	vol02_n4_vocab unit06
+発音	はつおん	pronunciation	vol02_n4_vocab unit06
+辞典	じてん	dictionary	vol02_n4_vocab unit06
+翻訳	ほんやく	translation	vol02_n4_vocab unit06
+小学校	しょうがっこう	elementary school	vol02_n4_vocab unit07
+中学校	ちゅうがっこう	junior high school	vol02_n4_vocab unit07
+高校	こうこう	high school	vol02_n4_vocab unit07
+大学生	だいがくせい	university student	vol02_n4_vocab unit07
+入学	にゅうがく	entering a school	vol02_n4_vocab unit07
+卒業	そつぎょう	graduation	vol02_n4_vocab unit07
+校長	こうちょう	school principal	vol02_n4_vocab unit07
+講義	こうぎ	lecture	vol02_n4_vocab unit07
+講堂	こうどう	assembly hall	vol02_n4_vocab unit07
+研究室	けんきゅうしつ	laboratory; professor's room	vol02_n4_vocab unit07
+研究	けんきゅう	research	vol02_n4_vocab unit08
+教育	きょういく	education	vol02_n4_vocab unit08
+試験	しけん	exam; test	vol02_n4_vocab unit08
+復習	ふくしゅう	review (of lessons)	vol02_n4_vocab unit08
+予習	よしゅう	preparing for a lesson	vol02_n4_vocab unit08
+答え	こたえ	answer	vol02_n4_vocab unit08
+レポート	レポート	report; paper	vol02_n4_vocab unit08
+テキスト	テキスト	textbook	vol02_n4_vocab unit08
+専門	せんもん	specialty; major	vol02_n4_vocab unit08
+学部	がくぶ	faculty; university department	vol02_n4_vocab unit08
+会議	かいぎ	meeting; conference	vol02_n4_vocab unit09
+会議室	かいぎしつ	meeting room	vol02_n4_vocab unit09
+事務所	じむしょ	office	vol02_n4_vocab unit09
+工場	こうじょう	factory	vol02_n4_vocab unit09
+社長	しゃちょう	company president	vol02_n4_vocab unit09
+部長	ぶちょう	department manager	vol02_n4_vocab unit09
+課長	かちょう	section manager	vol02_n4_vocab unit09
+公務員	こうむいん	government worker	vol02_n4_vocab unit09
+アルバイト	アルバイト	part-time job	vol02_n4_vocab unit09
+出席	しゅっせき	attendance	vol02_n4_vocab unit09
+社会	しゃかい	society	vol02_n4_vocab unit10
+経済	けいざい	economy	vol02_n4_vocab unit10
+政治	せいじ	politics	vol02_n4_vocab unit10
+法律	ほうりつ	law	vol02_n4_vocab unit10
+産業	さんぎょう	industry	vol02_n4_vocab unit10
+技術	ぎじゅつ	technology; skill	vol02_n4_vocab unit10
+貿易	ぼうえき	trade	vol02_n4_vocab unit10
+輸出	ゆしゅつ	export	vol02_n4_vocab unit10
+輸入	ゆにゅう	import	vol02_n4_vocab unit10
+国際	こくさい	international	vol02_n4_vocab unit10
+押し入れ	おしいれ	closet (for futons)	vol02_n4_vocab unit11
+引き出し	ひきだし	drawer	vol02_n4_vocab unit11
+棚	たな	shelf	vol02_n4_vocab unit11
+布団	ふとん	futon; bedding	vol02_n4_vocab unit11
+畳	たたみ	tatami mat	vol02_n4_vocab unit11
+壁	かべ	wall	vol02_n4_vocab unit11
+鏡	かがみ	mirror	vol02_n4_vocab unit11
+屋上	おくじょう	rooftop	vol02_n4_vocab unit11
+二階建て	にかいだて	two-story building	vol02_n4_vocab unit11
+近所	きんじょ	neighborhood	vol02_n4_vocab unit11
+電灯	でんとう	electric light	vol02_n4_vocab unit12
+暖房	だんぼう	heating	vol02_n4_vocab unit12
+冷房	れいぼう	air conditioning	vol02_n4_vocab unit12
+水道	すいどう	water supply; tap water	vol02_n4_vocab unit12
+ガス	ガス	gas	vol02_n4_vocab unit12
+カーテン	カーテン	curtain	vol02_n4_vocab unit12
+ステレオ	ステレオ	stereo	vol02_n4_vocab unit12
+パソコン	パソコン	personal computer	vol02_n4_vocab unit12
+ファックス	ファックス	fax	vol02_n4_vocab unit12
+ごみ	ごみ	trash; garbage	vol02_n4_vocab unit12
+着物	きもの	kimono	vol02_n4_vocab unit13
+下着	したぎ	underwear	vol02_n4_vocab unit13
+スーツ	スーツ	suit	vol02_n4_vocab unit13
+サンダル	サンダル	sandals	vol02_n4_vocab unit13
+手袋	てぶくろ	gloves	vol02_n4_vocab unit13
+指輪	ゆびわ	ring (jewelry)	vol02_n4_vocab unit13
+ハンドバッグ	ハンドバッグ	handbag	vol02_n4_vocab unit13
+スーツケース	スーツケース	suitcase	vol02_n4_vocab unit13
+アクセサリー	アクセサリー	accessory	vol02_n4_vocab unit13
+オーバー	オーバー	overcoat	vol02_n4_vocab unit13
+味	あじ	taste; flavor	vol02_n4_vocab unit14
+味噌	みそ	miso (bean paste)	vol02_n4_vocab unit14
+米	こめ	rice (uncooked)	vol02_n4_vocab unit14
+ぶどう	ぶどう	grapes	vol02_n4_vocab unit14
+ケーキ	ケーキ	cake	vol02_n4_vocab unit14
+サラダ	サラダ	salad	vol02_n4_vocab unit14
+ジャム	ジャム	jam	vol02_n4_vocab unit14
+サンドイッチ	サンドイッチ	sandwich	vol02_n4_vocab unit14
+ステーキ	ステーキ	steak	vol02_n4_vocab unit14
+ハンバーグ	ハンバーグ	hamburger steak	vol02_n4_vocab unit14
+生活	せいかつ	daily life; living	vol02_n4_vocab unit15
+用意	ようい	preparation	vol02_n4_vocab unit15
+支度	したく	getting ready	vol02_n4_vocab unit15
+用事	ようじ	errand; business to do	vol02_n4_vocab unit15
+留守	るす	being away from home	vol02_n4_vocab unit15
+引っ越す	ひっこす	to move (to a new home)	vol02_n4_vocab unit15
+片付ける	かたづける	to tidy up	vol02_n4_vocab unit15
+飾る	かざる	to decorate	vol02_n4_vocab unit15
+道具	どうぐ	tool	vol02_n4_vocab unit15
+ごちそう	ごちそう	feast; treat	vol02_n4_vocab unit15
+いらっしゃる	いらっしゃる	to be; to go; to come (respectful)	vol02_n4_vocab unit16
+おっしゃる	おっしゃる	to say (respectful)	vol02_n4_vocab unit16
+なさる	なさる	to do (respectful)	vol02_n4_vocab unit16
+くださる	くださる	to give me (respectful)	vol02_n4_vocab unit16
+召し上がる	めしあがる	to eat; to drink (respectful)	vol02_n4_vocab unit16
+ご覧になる	ごらんになる	to see; to look (respectful)	vol02_n4_vocab unit16
+いただく	いただく	to receive; to eat (humble)	vol02_n4_vocab unit16
+差し上げる	さしあげる	to give (humble)	vol02_n4_vocab unit16
+伺う	うかがう	to visit; to ask (humble)	vol02_n4_vocab unit16
+申す	もうす	to say; to be called (humble)	vol02_n4_vocab unit16
+申し上げる	もうしあげる	to say (very humble)	vol02_n4_vocab unit17
+参る	まいる	to go; to come (humble)	vol02_n4_vocab unit17
+致す	いたす	to do (humble)	vol02_n4_vocab unit17
+拝見	はいけん	looking at (humble)	vol02_n4_vocab unit17
+ご存じ	ごぞんじ	knowing (respectful)	vol02_n4_vocab unit17
+お礼	おれい	thanks; thank-you gift	vol02_n4_vocab unit17
+お祝い	おいわい	celebration; congratulations	vol02_n4_vocab unit17
+お見舞い	おみまい	visit to a sick person	vol02_n4_vocab unit17
+お土産	おみやげ	souvenir	vol02_n4_vocab unit17
+贈り物	おくりもの	gift; present	vol02_n4_vocab unit17
+値段	ねだん	price	vol02_n4_vocab unit18
+払う	はらう	to pay	vol02_n4_vocab unit18
+お釣り	おつり	change (money back)	vol02_n4_vocab unit18
+レジ	レジ	cash register; checkout	vol02_n4_vocab unit18
+売り場	うりば	sales floor; counter	vol02_n4_vocab unit18
+品物	しなもの	goods; item	vol02_n4_vocab unit18
+倍	ばい	double; times	vol02_n4_vocab unit18
+足す	たす	to add (numbers)	vol02_n4_vocab unit18
+割合	わりあい	rate; percentage	vol02_n4_vocab unit18
+足りる	たりる	to be enough	vol02_n4_vocab unit18
+選ぶ	えらぶ	to choose	vol02_n4_vocab unit19
+比べる	くらべる	to compare	vol02_n4_vocab unit19
+取り替える	とりかえる	to exchange; to replace	vol02_n4_vocab unit19
+予約	よやく	reservation	vol02_n4_vocab unit19
+利用	りよう	use	vol02_n4_vocab unit19
+届ける	とどける	to deliver	vol02_n4_vocab unit19
+受付	うけつけ	reception desk	vol02_n4_vocab unit19
+食料品	しょくりょうひん	groceries	vol02_n4_vocab unit19
+店員	てんいん	store clerk	vol02_n4_vocab unit19
+特別	とくべつ	special	vol02_n4_vocab unit19
+コンサート	コンサート	concert	vol02_n4_vocab unit20
+展覧会	てんらんかい	exhibition	vol02_n4_vocab unit20
+花見	はなみ	cherry-blossom viewing	vol02_n4_vocab unit20
+お祭り	おまつり	festival	vol02_n4_vocab unit20
+趣味	しゅみ	hobby	vol02_n4_vocab unit20
+運動	うんどう	exercise	vol02_n4_vocab unit20
+テニス	テニス	tennis	vol02_n4_vocab unit20
+水泳	すいえい	swimming	vol02_n4_vocab unit20
+柔道	じゅうどう	judo	vol02_n4_vocab unit20
+試合	しあい	match; game	vol02_n4_vocab unit20
+空港	くうこう	airport	vol02_n4_vocab unit21
+港	みなと	harbor; port	vol02_n4_vocab unit21
+駐車場	ちゅうしゃじょう	parking lot	vol02_n4_vocab unit21
+神社	じんじゃ	Shinto shrine	vol02_n4_vocab unit21
+寺	てら	Buddhist temple	vol02_n4_vocab unit21
+教会	きょうかい	church	vol02_n4_vocab unit21
+警察	けいさつ	police	vol02_n4_vocab unit21
+美術館	びじゅつかん	art museum	vol02_n4_vocab unit21
+動物園	どうぶつえん	zoo	vol02_n4_vocab unit21
+旅館	りょかん	Japanese-style inn	vol02_n4_vocab unit21
+急行	きゅうこう	express train	vol02_n4_vocab unit22
+特急	とっきゅう	limited express train	vol02_n4_vocab unit22
+乗り物	のりもの	vehicle	vol02_n4_vocab unit22
+乗り換える	のりかえる	to change (trains)	vol02_n4_vocab unit22
+交通	こうつう	traffic; transportation	vol02_n4_vocab unit22
+運転手	うんてんしゅ	driver	vol02_n4_vocab unit22
+事故	じこ	accident	vol02_n4_vocab unit22
+ガソリン	ガソリン	gasoline	vol02_n4_vocab unit22
+ガソリンスタンド	ガソリンスタンド	gas station	vol02_n4_vocab unit22
+エスカレーター	エスカレーター	escalator	vol02_n4_vocab unit22
+坂	さか	slope; hill	vol02_n4_vocab unit23
+郊外	こうがい	suburbs	vol02_n4_vocab unit23
+田舎	いなか	countryside	vol02_n4_vocab unit23
+島	しま	island	vol02_n4_vocab unit23
+湖	みずうみ	lake	vol02_n4_vocab unit23
+海岸	かいがん	seashore; coast	vol02_n4_vocab unit23
+景色	けしき	scenery; view	vol02_n4_vocab unit23
+通り	とおり	street; avenue	vol02_n4_vocab unit23
+真ん中	まんなか	middle; center	vol02_n4_vocab unit23
+隅	すみ	corner (inside)	vol02_n4_vocab unit23
+向かう	むかう	to head toward	vol02_n4_vocab unit24
+戻る	もどる	to return; to go back	vol02_n4_vocab unit24
+出発	しゅっぱつ	departure	vol02_n4_vocab unit24
+遅れる	おくれる	to be late	vol02_n4_vocab unit24
+間に合う	まにあう	to be in time	vol02_n4_vocab unit24
+込む	こむ	to be crowded	vol02_n4_vocab unit24
+案内	あんない	guide; guidance	vol02_n4_vocab unit24
+見物	けんぶつ	sightseeing	vol02_n4_vocab unit24
+訪ねる	たずねる	to visit	vol02_n4_vocab unit24
+遠く	とおく	far away; distance	vol02_n4_vocab unit24
+世界	せかい	world	vol02_n4_vocab unit25
+アジア	アジア	Asia	vol02_n4_vocab unit25
+アフリカ	アフリカ	Africa	vol02_n4_vocab unit25
+アメリカ	アメリカ	America	vol02_n4_vocab unit25
+西洋	せいよう	the West	vol02_n4_vocab unit25
+文化	ぶんか	culture	vol02_n4_vocab unit25
+周り	まわり	surroundings; around	vol02_n4_vocab unit25
+表	おもて	front; outside	vol02_n4_vocab unit25
+裏	うら	back; reverse side	vol02_n4_vocab unit25
+場所	ばしょ	place; location	vol02_n4_vocab unit25
+首	くび	neck	vol02_n4_vocab unit26
+腕	うで	arm	vol02_n4_vocab unit26
+指	ゆび	finger	vol02_n4_vocab unit26
+喉	のど	throat	vol02_n4_vocab unit26
+背中	せなか	back (of the body)	vol02_n4_vocab unit26
+毛	け	hair; fur	vol02_n4_vocab unit26
+ひげ	ひげ	beard; mustache	vol02_n4_vocab unit26
+血	ち	blood	vol02_n4_vocab unit26
+熱	ねつ	fever; heat	vol02_n4_vocab unit26
+具合	ぐあい	condition; how one is	vol02_n4_vocab unit26
+歯医者	はいしゃ	dentist	vol02_n4_vocab unit27
+入院	にゅういん	entering a hospital	vol02_n4_vocab unit27
+退院	たいいん	leaving a hospital	vol02_n4_vocab unit27
+注射	ちゅうしゃ	injection; shot	vol02_n4_vocab unit27
+治る	なおる	to get well; to heal	vol02_n4_vocab unit27
+痩せる	やせる	to lose weight	vol02_n4_vocab unit27
+太る	ふとる	to gain weight	vol02_n4_vocab unit27
+眠る	ねむる	to sleep	vol02_n4_vocab unit27
+倒れる	たおれる	to collapse; to fall down	vol02_n4_vocab unit27
+噛む	かむ	to bite; to chew	vol02_n4_vocab unit27
+危険	きけん	danger	vol02_n4_vocab unit28
+安全	あんぜん	safety	vol02_n4_vocab unit28
+火事	かじ	fire (burning building)	vol02_n4_vocab unit28
+地震	じしん	earthquake	vol02_n4_vocab unit28
+台風	たいふう	typhoon	vol02_n4_vocab unit28
+泥棒	どろぼう	thief	vol02_n4_vocab unit28
+盗む	ぬすむ	to steal	vol02_n4_vocab unit28
+逃げる	にげる	to run away; to escape	vol02_n4_vocab unit28
+捕まえる	つかまえる	to catch; to arrest	vol02_n4_vocab unit28
+戦争	せんそう	war	vol02_n4_vocab unit28
+触る	さわる	to touch	vol02_n4_vocab unit29
+滑る	すべる	to slip; to slide	vol02_n4_vocab unit29
+踏む	ふむ	to step on	vol02_n4_vocab unit29
+打つ	うつ	to hit; to strike	vol02_n4_vocab unit29
+投げる	なげる	to throw	vol02_n4_vocab unit29
+拾う	ひろう	to pick up	vol02_n4_vocab unit29
+騒ぐ	さわぐ	to make noise	vol02_n4_vocab unit29
+叱る	しかる	to scold	vol02_n4_vocab unit29
+いじめる	いじめる	to bully; to tease	vol02_n4_vocab unit29
+生きる	いきる	to live; to be alive	vol02_n4_vocab unit29
+原因	げんいん	cause	vol02_n4_vocab unit30
+理由	りゆう	reason	vol02_n4_vocab unit30
+機会	きかい	chance; opportunity	vol02_n4_vocab unit30
+経験	けいけん	experience	vol02_n4_vocab unit30
+失敗	しっぱい	failure; mistake	vol02_n4_vocab unit30
+喧嘩	けんか	quarrel; fight	vol02_n4_vocab unit30
+故障	こしょう	breakdown; out of order	vol02_n4_vocab unit30
+場合	ばあい	case; situation	vol02_n4_vocab unit30
+点	てん	point; score	vol02_n4_vocab unit30
+亡くなる	なくなる	to pass away	vol02_n4_vocab unit30
+空気	くうき	air	vol02_n4_vocab unit31
+草	くさ	grass	vol02_n4_vocab unit31
+雲	くも	cloud	vol02_n4_vocab unit31
+砂	すな	sand	vol02_n4_vocab unit31
+石	いし	stone	vol02_n4_vocab unit31
+星	ほし	star	vol02_n4_vocab unit31
+森	もり	forest	vol02_n4_vocab unit31
+林	はやし	woods	vol02_n4_vocab unit31
+虫	むし	insect; bug	vol02_n4_vocab unit31
+小鳥	ことり	small bird	vol02_n4_vocab unit31
+天気予報	てんきよほう	weather forecast	vol02_n4_vocab unit32
+季節	きせつ	season	vol02_n4_vocab unit32
+冷える	ひえる	to get cold	vol02_n4_vocab unit32
+暮れる	くれる	to get dark	vol02_n4_vocab unit32
+止む	やむ	to stop (rain, wind)	vol02_n4_vocab unit32
+降り出す	ふりだす	to begin to rain or snow	vol02_n4_vocab unit32
+光	ひかり	light	vol02_n4_vocab unit32
+光る	ひかる	to shine	vol02_n4_vocab unit32
+火	ひ	fire	vol02_n4_vocab unit32
+湯	ゆ	hot water	vol02_n4_vocab unit32
+沸く	わく	to boil (by itself)	vol02_n4_vocab unit33
+沸かす	わかす	to boil (something)	vol02_n4_vocab unit33
+焼く	やく	to bake; to grill	vol02_n4_vocab unit33
+焼ける	やける	to burn; to be grilled	vol02_n4_vocab unit33
+濡れる	ぬれる	to get wet	vol02_n4_vocab unit33
+乾く	かわく	to get dry	vol02_n4_vocab unit33
+汚れる	よごれる	to get dirty	vol02_n4_vocab unit33
+割れる	われる	to break; to crack	vol02_n4_vocab unit33
+壊れる	こわれる	to break down	vol02_n4_vocab unit33
+壊す	こわす	to break (something)	vol02_n4_vocab unit33
+植える	うえる	to plant	vol02_n4_vocab unit34
+育てる	そだてる	to raise; to grow	vol02_n4_vocab unit34
+枝	えだ	branch	vol02_n4_vocab unit34
+増える	ふえる	to increase	vol02_n4_vocab unit34
+人口	じんこう	population	vol02_n4_vocab unit34
+糸	いと	thread	vol02_n4_vocab unit34
+人形	にんぎょう	doll	vol02_n4_vocab unit34
+おもちゃ	おもちゃ	toy	vol02_n4_vocab unit34
+小説	しょうせつ	novel	vol02_n4_vocab unit34
+漫画	まんが	comic; manga	vol02_n4_vocab unit34
+音	おと	sound	vol02_n4_vocab unit35
+匂い	におい	smell	vol02_n4_vocab unit35
+形	かたち	shape	vol02_n4_vocab unit35
+鳴る	なる	to ring; to sound	vol02_n4_vocab unit35
+聞こえる	きこえる	to be heard	vol02_n4_vocab unit35
+見える	みえる	to be seen; to come into view	vol02_n4_vocab unit35
+揺れる	ゆれる	to shake; to sway	vol02_n4_vocab unit35
+美しい	うつくしい	beautiful	vol02_n4_vocab unit35
+素晴らしい	すばらしい	wonderful	vol02_n4_vocab unit35
+珍しい	めずらしい	rare; unusual	vol02_n4_vocab unit35
+この間	このあいだ	the other day	vol02_n4_vocab unit36
+この頃	このごろ	these days	vol02_n4_vocab unit36
+最近	さいきん	recently	vol02_n4_vocab unit36
+昔	むかし	long ago; old days	vol02_n4_vocab unit36
+将来	しょうらい	future	vol02_n4_vocab unit36
+時代	じだい	era; period	vol02_n4_vocab unit36
+昼間	ひるま	daytime	vol02_n4_vocab unit36
+昼休み	ひるやすみ	lunch break	vol02_n4_vocab unit36
+今夜	こんや	tonight	vol02_n4_vocab unit36
+さっき	さっき	a little while ago	vol02_n4_vocab unit36
+これから	これから	from now on	vol02_n4_vocab unit37
+今度	こんど	this time; next time	vol02_n4_vocab unit37
+再来月	さらいげつ	the month after next	vol02_n4_vocab unit37
+再来週	さらいしゅう	the week after next	vol02_n4_vocab unit37
+久しぶり	ひさしぶり	after a long time	vol02_n4_vocab unit37
+しばらく	しばらく	for a while	vol02_n4_vocab unit37
+最初	さいしょ	first; beginning	vol02_n4_vocab unit37
+最後	さいご	last; end	vol02_n4_vocab unit37
+終わり	おわり	the end	vol02_n4_vocab unit37
+予定	よてい	plan; schedule	vol02_n4_vocab unit37
+たまに	たまに	once in a while	vol02_n4_vocab unit38
+一度	いちど	once; one time	vol02_n4_vocab unit38
+まず	まず	first of all	vol02_n4_vocab unit38
+以上	いじょう	more than; this is all	vol02_n4_vocab unit38
+以下	いか	less than; below	vol02_n4_vocab unit38
+以内	いない	within	vol02_n4_vocab unit38
+以外	いがい	other than; except	vol02_n4_vocab unit38
+内	うち	inside; within	vol02_n4_vocab unit38
+大抵	たいてい	usually; mostly	vol02_n4_vocab unit38
+大分	だいぶ	quite; fairly	vol02_n4_vocab unit38
+始める	はじめる	to start; to begin	vol02_n4_vocab unit39
+続く	つづく	to continue (by itself)	vol02_n4_vocab unit39
+続ける	つづける	to continue (doing)	vol02_n4_vocab unit39
+都合	つごう	convenience; circumstances	vol02_n4_vocab unit39
+正月	しょうがつ	New Year	vol02_n4_vocab unit39
+とうとう	とうとう	at last; finally	vol02_n4_vocab unit39
+やっと	やっと	at last; barely	vol02_n4_vocab unit39
+そろそろ	そろそろ	soon; gradually	vol02_n4_vocab unit39
+もうすぐ	もうすぐ	very soon	vol02_n4_vocab unit39
+日記	にっき	diary	vol02_n4_vocab unit39
+十分	じゅうぶん	enough; plenty	vol02_n4_vocab unit40
+非常に	ひじょうに	extremely	vol02_n4_vocab unit40
+随分	ずいぶん	very; quite	vol02_n4_vocab unit40
+中々	なかなか	quite; not easily	vol02_n4_vocab unit40
+大体	だいたい	roughly; mostly	vol02_n4_vocab unit40
+特に	とくに	especially	vol02_n4_vocab unit40
+ほとんど	ほとんど	almost; hardly any	vol02_n4_vocab unit40
+全然	ぜんぜん	not at all	vol02_n4_vocab unit40
+決して	けっして	never	vol02_n4_vocab unit40
+最も	もっとも	most	vol02_n4_vocab unit40
+上がる	あがる	to go up (by itself)	vol02_n4_vocab unit41
+下がる	さがる	to go down (by itself)	vol02_n4_vocab unit41
+下げる	さげる	to lower (something)	vol02_n4_vocab unit41
+落ちる	おちる	to fall	vol02_n4_vocab unit41
+落とす	おとす	to drop (something)	vol02_n4_vocab unit41
+折る	おる	to break; to fold (something)	vol02_n4_vocab unit41
+折れる	おれる	to break; to snap (by itself)	vol02_n4_vocab unit41
+動く	うごく	to move (by itself)	vol02_n4_vocab unit41
+進む	すすむ	to go forward	vol02_n4_vocab unit41
+回る	まわる	to turn; to go around	vol02_n4_vocab unit41
+決まる	きまる	to be decided	vol02_n4_vocab unit42
+決める	きめる	to decide (something)	vol02_n4_vocab unit42
+見つかる	みつかる	to be found	vol02_n4_vocab unit42
+見つける	みつける	to find (something)	vol02_n4_vocab unit42
+探す	さがす	to look for	vol02_n4_vocab unit42
+調べる	しらべる	to look up; to check	vol02_n4_vocab unit42
+考える	かんがえる	to think	vol02_n4_vocab unit42
+思い出す	おもいだす	to remember	vol02_n4_vocab unit42
+間違える	まちがえる	to make a mistake	vol02_n4_vocab unit42
+知らせる	しらせる	to let someone know	vol02_n4_vocab unit42
+直る	なおる	to be fixed; to be corrected	vol02_n4_vocab unit43
+直す	なおす	to fix; to correct	vol02_n4_vocab unit43
+変わる	かわる	to change (by itself)	vol02_n4_vocab unit43
+立てる	たてる	to stand (something) up	vol02_n4_vocab unit43
+建てる	たてる	to build	vol02_n4_vocab unit43
+集まる	あつまる	to gather (by themselves)	vol02_n4_vocab unit43
+集める	あつめる	to collect (something)	vol02_n4_vocab unit43
+無くなる	なくなる	to be lost; to run out	vol02_n4_vocab unit43
+残る	のこる	to remain	vol02_n4_vocab unit43
+捨てる	すてる	to throw away	vol02_n4_vocab unit43
+運ぶ	はこぶ	to carry; to transport	vol02_n4_vocab unit44
+送る	おくる	to send	vol02_n4_vocab unit44
+通う	かよう	to commute; to attend	vol02_n4_vocab unit44
+通る	とおる	to pass through	vol02_n4_vocab unit44
+移る	うつる	to move (to another place)	vol02_n4_vocab unit44
+写す	うつす	to copy; to photograph	vol02_n4_vocab unit44
+迎える	むかえる	to welcome; to meet	vol02_n4_vocab unit44
+起こす	おこす	to wake (someone) up	vol02_n4_vocab unit44
+受ける	うける	to take (an exam); to receive	vol02_n4_vocab unit44
+伝える	つたえる	to convey; to tell	vol02_n4_vocab unit44
+行う	おこなう	to carry out; to hold (an event)	vol02_n4_vocab unit45
+慣れる	なれる	to get used to	vol02_n4_vocab unit45
+似る	にる	to resemble	vol02_n4_vocab unit45
+負ける	まける	to lose	vol02_n4_vocab unit45
+勝つ	かつ	to win	vol02_n4_vocab unit45
+急ぐ	いそぐ	to hurry	vol02_n4_vocab unit45
+止める	とめる	to stop (something)	vol02_n4_vocab unit45
+包む	つつむ	to wrap	vol02_n4_vocab unit45
+塗る	ぬる	to paint; to spread on	vol02_n4_vocab unit45
+過ぎる	すぎる	to pass; to exceed	vol02_n4_vocab unit45
+厳しい	きびしい	strict; severe	vol02_n4_vocab unit46
+細かい	こまかい	small; detailed	vol02_n4_vocab unit46
+苦い	にがい	bitter	vol02_n4_vocab unit46
+眠い	ねむい	sleepy	vol02_n4_vocab unit46
+酷い	ひどい	terrible; awful	vol02_n4_vocab unit46
+浅い	あさい	shallow	vol02_n4_vocab unit46
+深い	ふかい	deep	vol02_n4_vocab unit46
+硬い	かたい	hard; stiff	vol02_n4_vocab unit46
+柔らかい	やわらかい	soft	vol02_n4_vocab unit46
+正しい	ただしい	correct; right	vol02_n4_vocab unit46
+凄い	すごい	amazing; terrible	vol02_n4_vocab unit47
+可笑しい	おかしい	funny; strange	vol02_n4_vocab unit47
+複雑	ふくざつ	complicated	vol02_n4_vocab unit47
+簡単	かんたん	simple; easy	vol02_n4_vocab unit47
+不便	ふべん	inconvenient	vol02_n4_vocab unit47
+必要	ひつよう	necessary	vol02_n4_vocab unit47
+適当	てきとう	suitable; random	vol02_n4_vocab unit47
+自由	じゆう	free; freedom	vol02_n4_vocab unit47
+盛ん	さかん	popular; thriving	vol02_n4_vocab unit47
+確か	たしか	certain; if I remember right	vol02_n4_vocab unit47
+しっかり	しっかり	firmly; properly	vol02_n4_vocab unit48
+すっかり	すっかり	completely	vol02_n4_vocab unit48
+どんどん	どんどん	rapidly; one after another	vol02_n4_vocab unit48
+はっきり	はっきり	clearly	vol02_n4_vocab unit48
+きっと	きっと	surely; I'm sure	vol02_n4_vocab unit48
+必ず	かならず	without fail; always	vol02_n4_vocab unit48
+ちっとも	ちっとも	not at all (with negative)	vol02_n4_vocab unit48
+なるべく	なるべく	as much as possible	vol02_n4_vocab unit48
+できるだけ	できるだけ	as far as one can	vol02_n4_vocab unit48
+もちろん	もちろん	of course	vol02_n4_vocab unit48
+それで	それで	so; and then	vol02_n4_vocab unit49
+それに	それに	besides; in addition	vol02_n4_vocab unit49
+だから	だから	so; therefore	vol02_n4_vocab unit49
+すると	すると	then; and so	vol02_n4_vocab unit49
+または	または	or	vol02_n4_vocab unit49
+もし	もし	if	vol02_n4_vocab unit49
+例えば	たとえば	for example	vol02_n4_vocab unit49
+こう	こう	like this	vol02_n4_vocab unit49
+ああ	ああ	like that (far)	vol02_n4_vocab unit49
+そんな	そんな	that kind of	vol02_n4_vocab unit49
+あんな	あんな	that kind of (far)	vol02_n4_vocab unit50
+そんなに	そんなに	so much	vol02_n4_vocab unit50
+それほど	それほど	to that extent	vol02_n4_vocab unit50
+是非	ぜひ	by all means	vol02_n4_vocab unit50
+だめ	だめ	no good; not allowed	vol02_n4_vocab unit50
+つもり	つもり	intention; plan	vol02_n4_vocab unit50
+はず	はず	should be; expected	vol02_n4_vocab unit50
+訳	わけ	reason; meaning	vol02_n4_vocab unit50
+ため	ため	for the sake of; because of	vol02_n4_vocab unit50
+なるほど	なるほど	I see; indeed	vol02_n4_vocab unit50

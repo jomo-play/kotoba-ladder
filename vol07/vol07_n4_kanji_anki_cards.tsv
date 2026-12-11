@@ -1,0 +1,163 @@
+#separator:tab
+#html:false
+#columns:Front	Back	Unit	Tags
+教	teach - キョウ (kyou); おし(える) (oshi(eru))	Unit 1	kanji
+習	learn; practise - シュウ (shuu); なら(う) (nara(u))	Unit 1	kanji
+勉	make an effort - ベン (ben)	Unit 1	kanji
+試	try; test - シ (shi); ため(す) (tame(su))	Unit 1	kanji
+験	test; verification - ケン (ken)	Unit 1	kanji
+字	letter; character - ジ (ji)	Unit 2	kanji
+答	answer - トウ (tou); こた(える) (kota(eru))	Unit 2	kanji
+問	ask; question - モン (mon); と(う) (to(u))	Unit 2	kanji
+題	topic; title - ダイ (dai)	Unit 2	kanji
+文	sentence; writing - ブン (bun)	Unit 2	kanji
+英	English; England - エイ (ei)	Unit 3	kanji
+漢	Chinese; China - カン (kan)	Unit 3	kanji
+画	picture; stroke - ガ (ga); カク (kaku)	Unit 3	kanji
+写	copy; photograph - シャ (sha); うつ(す) (utsu(su))	Unit 3	kanji
+図	map; diagram - ズ (zu); ト (to)	Unit 3	kanji
+研	study; polish - ケン (ken)	Unit 4	kanji
+究	investigate - キュウ (kyuu)	Unit 4	kanji
+院	institution - イン (in)	Unit 4	kanji
+館	large building - カン (kan)	Unit 4	kanji
+堂	hall - ドウ (dou)	Unit 4	kanji
+業	business; work - ギョウ (gyou)	Unit 5	kanji
+員	member; staff - イン (in)	Unit 5	kanji
+者	person - シャ (sha)	Unit 5	kanji
+仕	serve; do - シ (shi)	Unit 5	kanji
+事	matter; thing - ジ (ji); こと (koto)	Unit 5	kanji
+力	power; strength - リョク (ryoku); ちから (chikara)	Unit 6	kanji
+発	set out; emit - ハツ (hatsu)	Unit 6	kanji
+用	use; business - ヨウ (you)	Unit 6	kanji
+作	make; work - サク (saku); サ (sa); つく(る) (tsuku(ru))	Unit 6	kanji
+工	craft; construction - コウ (kou)	Unit 6	kanji
+公	public - コウ (kou)	Unit 7	kanji
+私	private; I - シ (shi); わたし (watashi)	Unit 7	kanji
+主	main; master - シュ (shu); おも (omo)	Unit 7	kanji
+有	have; exist - ユウ (yuu)	Unit 7	kanji
+無	none; without - ム (mu); ブ (bu)	Unit 7	kanji
+品	goods; article - ヒン (hin); しな (shina)	Unit 8	kanji
+物	thing - ブツ (butsu); もの (mono)	Unit 8	kanji
+台	stand; counter for machines - ダイ (dai); タイ (tai)	Unit 8	kanji
+紙	paper - シ (shi); かみ (kami)	Unit 8	kanji
+計	measure; plan - ケイ (kei); はか(る) (haka(ru))	Unit 8	kanji
+家	house; family - カ (ka); いえ (ie)	Unit 9	kanji
+屋	shop; roof - オク (oku); や (ya)	Unit 9	kanji
+建	build - ケン (ken); た(てる) (ta(teru))	Unit 9	kanji
+住	live; reside - ジュウ (juu); す(む) (su(mu))	Unit 9	kanji
+室	room - シツ (shitsu)	Unit 9	kanji
+服	clothes - フク (fuku)	Unit 10	kanji
+銀	silver - ギン (gin)	Unit 10	kanji
+売	sell - バイ (bai); う(る) (u(ru))	Unit 10	kanji
+貸	lend - タイ (tai); か(す) (ka(su))	Unit 10	kanji
+借	borrow - シャク (shaku); か(りる) (ka(riru))	Unit 10	kanji
+茶	tea - チャ (cha); サ (sa)	Unit 11	kanji
+飯	meal; cooked rice - ハン (han)	Unit 11	kanji
+味	taste; meaning - ミ (mi); あじ (aji)	Unit 11	kanji
+肉	meat - ニク (niku)	Unit 11	kanji
+料	fee; materials - リョウ (ryou)	Unit 11	kanji
+魚	fish - ギョ (gyo); さかな (sakana)	Unit 12	kanji
+鳥	bird - チョウ (chou); とり (tori)	Unit 12	kanji
+犬	dog - ケン (ken); いぬ (inu)	Unit 12	kanji
+牛	cow; cattle - ギュウ (gyuu); うし (ushi)	Unit 12	kanji
+野	field; plain - ヤ (ya); の (no)	Unit 12	kanji
+春	spring - シュン (shun); はる (haru)	Unit 13	kanji
+夏	summer - カ (ka); なつ (natsu)	Unit 13	kanji
+秋	autumn - シュウ (shuu); あき (aki)	Unit 13	kanji
+冬	winter - トウ (tou); ふゆ (fuyu)	Unit 13	kanji
+風	wind; style - フウ (fuu); かぜ (kaze)	Unit 13	kanji
+朝	morning - チョウ (chou); あさ (asa)	Unit 14	kanji
+昼	noon; daytime - チュウ (chuu); ひる (hiru)	Unit 14	kanji
+夕	evening - セキ (seki); ゆう (yuu)	Unit 14	kanji
+夜	night - ヤ (ya); よる (yoru); よ (yo)	Unit 14	kanji
+早	early; fast - ソウ (sou); はや(い) (haya(i))	Unit 14	kanji
+色	color - ショク (shoku); いろ (iro)	Unit 15	kanji
+赤	red - セキ (seki); あか(い) (aka(i))	Unit 15	kanji
+青	blue; green - セイ (sei); あお(い) (ao(i))	Unit 15	kanji
+黒	black - コク (koku); くろ(い) (kuro(i))	Unit 15	kanji
+音	sound - オン (on); おと (oto); ね (ne)	Unit 15	kanji
+田	rice field - デン (den); た (ta)	Unit 16	kanji
+海	sea - カイ (kai); うみ (umi)	Unit 16	kanji
+洋	ocean; Western - ヨウ (you)	Unit 16	kanji
+地	ground; land - チ (chi); ジ (ji)	Unit 16	kanji
+界	world; realm - カイ (kai)	Unit 16	kanji
+町	town - チョウ (chou); まち (machi)	Unit 17	kanji
+京	capital - キョウ (kyou); みやこ (miyako)	Unit 17	kanji
+場	place - ジョウ (jou); ば (ba)	Unit 17	kanji
+所	place - ショ (sho); ところ (tokoro)	Unit 17	kanji
+門	gate - モン (mon)	Unit 17	kanji
+兄	older brother - キョウ (kyou); あに (ani)	Unit 18	kanji
+姉	older sister - シ (shi); あね (ane)	Unit 18	kanji
+弟	younger brother - ダイ (dai); デ (de); おとうと (otouto)	Unit 18	kanji
+妹	younger sister - マイ (mai); いもうと (imouto)	Unit 18	kanji
+親	parent - シン (shin); おや (oya)	Unit 18	kanji
+体	body - タイ (tai); からだ (karada)	Unit 19	kanji
+頭	head - トウ (tou); ズ (zu); あたま (atama)	Unit 19	kanji
+耳	ear - ジ (ji); みみ (mimi)	Unit 19	kanji
+病	illness - ビョウ (byou)	Unit 19	kanji
+医	doctor; medicine - イ (i)	Unit 19	kanji
+思	think - シ (shi); おも(う) (omo(u))	Unit 20	kanji
+考	think; consider - コウ (kou); かんが(える) (kanga(eru))	Unit 20	kanji
+知	know - チ (chi); し(る) (shi(ru))	Unit 20	kanji
+意	meaning; mind - イ (i)	Unit 20	kanji
+心	heart; mind - シン (shin); こころ (kokoro)	Unit 20	kanji
+通	pass; commute - ツウ (tsuu); とお(る) (too(ru)); かよ(う) (kayo(u))	Unit 21	kanji
+運	carry; luck - ウン (un); はこ(ぶ) (hako(bu))	Unit 21	kanji
+転	turn; roll - テン (ten); ころ(ぶ) (koro(bu))	Unit 21	kanji
+送	send - ソウ (sou); おく(る) (oku(ru))	Unit 21	kanji
+乗	ride - ジョウ (jou); の(る) (no(ru))	Unit 21	kanji
+歩	walk - ホ (ho); ある(く) (aru(ku))	Unit 22	kanji
+走	run - ソウ (sou); はし(る) (hashi(ru))	Unit 22	kanji
+帰	return home - キ (ki); かえ(る) (kae(ru))	Unit 22	kanji
+去	leave; past - キョ (kyo); さ(る) (sa(ru))	Unit 22	kanji
+待	wait - タイ (tai); ま(つ) (ma(tsu))	Unit 22	kanji
+旅	trip - リョ (ryo); たび (tabi)	Unit 23	kanji
+着	arrive; wear - チャク (chaku); つ(く) (tsu(ku)); き(る) (ki(ru))	Unit 23	kanji
+近	near - キン (kin); ちか(い) (chika(i))	Unit 23	kanji
+遠	far - エン (en); とお(い) (too(i))	Unit 23	kanji
+急	hurry; sudden - キュウ (kyuu); いそ(ぐ) (iso(gu))	Unit 23	kanji
+始	begin - シ (shi); はじ(める) (haji(meru))	Unit 24	kanji
+終	end - シュウ (shuu); お(わる) (o(waru))	Unit 24	kanji
+開	open - カイ (kai); あ(ける) (a(keru)); ひら(く) (hira(ku))	Unit 24	kanji
+起	get up; occur - キ (ki); お(きる) (o(kiru)); お(こす) (o(kosu))	Unit 24	kanji
+止	stop - シ (shi); と(まる) (to(maru)); や(める) (ya(meru))	Unit 24	kanji
+使	use - シ (shi); つか(う) (tsuka(u))	Unit 25	kanji
+持	hold; have - ジ (ji); も(つ) (mo(tsu))	Unit 25	kanji
+集	gather - シュウ (shuu); あつ(まる) (atsu(maru)); あつ(める) (atsu(meru))	Unit 25	kanji
+引	pull - イン (in); ひ(く) (hi(ku))	Unit 25	kanji
+切	cut - セツ (setsu); き(る) (ki(ru))	Unit 25	kanji
+悪	bad - アク (aku); わる(い) (waru(i))	Unit 26	kanji
+強	strong - キョウ (kyou); つよ(い) (tsuyo(i))	Unit 26	kanji
+好	like - コウ (kou); す(く) (su(ku))	Unit 26	kanji
+太	thick; fat - タイ (tai); ふと(い) (futo(i))	Unit 26	kanji
+重	heavy - ジュウ (juu); おも(い) (omo(i))	Unit 26	kanji
+短	short - タン (tan); みじか(い) (mijika(i))	Unit 27	kanji
+広	wide - コウ (kou); ひろ(い) (hiro(i))	Unit 27	kanji
+正	correct - ショウ (shou); ただ(しい) (tada(shii))	Unit 27	kanji
+特	special - トク (toku)	Unit 27	kanji
+別	separate; another - ベツ (betsu); わか(れる) (waka(reru))	Unit 27	kanji
+万	ten thousand - マン (man); バン (ban)	Unit 28	kanji
+回	time; turn - カイ (kai); まわ(る) (mawa(ru))	Unit 28	kanji
+度	degree; time - ド (do); たび (tabi)	Unit 28	kanji
+以	from; by means of - イ (i)	Unit 28	kanji
+同	same - ドウ (dou); おな(じ) (ona(ji))	Unit 28	kanji
+世	world; generation - セ (se); セイ (sei); よ (yo)	Unit 29	kanji
+代	generation; replace - ダイ (dai); か(わる) (ka(waru))	Unit 29	kanji
+族	family; tribe - ゾク (zoku)	Unit 29	kanji
+産	produce; give birth - サン (san); う(む) (u(mu))	Unit 29	kanji
+死	die; death - シ (shi); し(ぬ) (shi(nu))	Unit 29	kanji
+理	reason; logic - リ (ri)	Unit 30	kanji
+方	direction; way; person - ホウ (hou); かた (kata)	Unit 30	kanji
+質	quality; nature - シツ (shitsu); シチ (shichi)	Unit 30	kanji
+注	pour; note - チュウ (chuu); そそ(ぐ) (soso(gu))	Unit 30	kanji
+明	bright; clear - メイ (mei); ミョウ (myou); あか(るい) (aka(rui))	Unit 30	kanji
+自	self - ジ (ji)	Unit 31	kanji
+不	not; un- - フ (fu)	Unit 31	kanji
+便	convenient; mail - ベン (ben); ビン (bin); たよ(り) (tayo(ri))	Unit 31	kanji
+真	true; real - シン (shin); ま (ma)	Unit 31	kanji
+元	origin; former - ゲン (gen); ガン (gan); もと (moto)	Unit 31	kanji
+動	move - ドウ (dou); うご(く) (ugo(ku))	Unit 32	kanji
+楽	music; enjoyable - ガク (gaku); ラク (raku); たの(しい) (tano(shii))	Unit 32	kanji
+歌	song; sing - カ (ka); うた (uta)	Unit 32	kanji
+映	reflect; project - エイ (ei); うつ(る) (utsu(ru))	Unit 32	kanji
+曜	day of the week - ヨウ (you)	Unit 32	kanji

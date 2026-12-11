@@ -1,0 +1,43 @@
+#separator:tab
+#html:false
+#columns:Front	Back	Chapter	Tags
+A は B です	A is B	Chapter 1	grammar
+A は B では ありません	A is not B	Chapter 1	grammar
+〜ですか	Is it ...? (question)	Chapter 1	grammar
+A も B です	A is also B	Chapter 1	grammar
+A の B	B of A / A's B	Chapter 1	grammar
+これ・それ・あれ	this / that / that over there (things)	Chapter 2	grammar
+この・その・あの	this / that / that over there + noun	Chapter 2	grammar
+ここ・そこ・あそこ	here / there / over there	Chapter 2	grammar
+だれ・なに	who / what	Chapter 2	grammar
+どこ・どれ・どの	where / which one / which + noun	Chapter 2	grammar
+N が あります	there is N (things) / I have N	Chapter 3	grammar
+N が います	there is N (people, animals) / I have N	Chapter 3	grammar
+Place に N が あります/います	there is N in/at Place	Chapter 3	grammar
+N は Place に あります/います	N is in/at Place	Chapter 3	grammar
+うえ・した・なか・まえ・うしろ・となり	on / under / in / in front / behind / next to	Chapter 3	grammar
+ます・ません	do / does not do (polite present and future)	Chapter 4	grammar
+ました・ませんでした	did / did not do (polite past)	Chapter 4	grammar
+を	marks the thing a verb acts on	Chapter 4	grammar
+に・へ	to (a place)	Chapter 4	grammar
+で	at / in (place of action); by / with (means)	Chapter 4	grammar
+ませんか	Would you like to ...? (invitation)	Chapter 5	grammar
+ましょう	Let's ...	Chapter 5	grammar
+たいです	I want to ...	Chapter 5	grammar
+てください	Please do ...	Chapter 5	grammar
+ています	is doing; state	Chapter 5	grammar
+い-adjectives	is ~ / is not ~ (i-adjectives)	Chapter 6	grammar
+い-adjectives: past	was ~ / was not ~	Chapter 6	grammar
+な-adjectives	is ~ / is not ~ (na-adjectives)	Chapter 6	grammar
+Adjective + noun	an adjective before a noun	Chapter 6	grammar
+Joining adjectives (くて・で)	and (joining adjectives)	Chapter 6	grammar
+から・まで	from A / until B	Chapter 7	grammar
+と・や	and / with / and so on	Chapter 7	grammar
+が・から (but / because)	but / because	Chapter 7	grammar
+より・ほうが	A is more ~ than B	Chapter 7	grammar
+いちばん	the most ~	Chapter 7	grammar
+Telling the time	at ~ o'clock	Chapter 8	grammar
+Counting words	counting things and people	Chapter 8	grammar
+ごろ・ぐらい・だけ・ずつ	about / only / each	Chapter 8	grammar
+すき・きらい・じょうず・へた	like / dislike / good at / poor at	Chapter 8	grammar
+ほしい	I want N	Chapter 8	grammar
