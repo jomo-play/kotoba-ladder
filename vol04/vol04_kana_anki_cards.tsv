@@ -1,0 +1,543 @@
+#separator:tab
+#html:false
+#columns:Front	Back	Unit	Tags
+あ	a	Unit 1	kana_hira
+い	i	Unit 1	kana_hira
+う	u	Unit 1	kana_hira
+え	e	Unit 1	kana_hira
+お	o	Unit 1	kana_hira
+か	ka	Unit 2	kana_hira
+き	ki	Unit 2	kana_hira
+く	ku	Unit 2	kana_hira
+け	ke	Unit 2	kana_hira
+こ	ko	Unit 2	kana_hira
+さ	sa	Unit 3	kana_hira
+し	shi	Unit 3	kana_hira
+す	su	Unit 3	kana_hira
+せ	se	Unit 3	kana_hira
+そ	so	Unit 3	kana_hira
+た	ta	Unit 4	kana_hira
+ち	chi	Unit 4	kana_hira
+つ	tsu	Unit 4	kana_hira
+て	te	Unit 4	kana_hira
+と	to	Unit 4	kana_hira
+な	na	Unit 5	kana_hira
+に	ni	Unit 5	kana_hira
+ぬ	nu	Unit 5	kana_hira
+ね	ne	Unit 5	kana_hira
+の	no	Unit 5	kana_hira
+は	ha	Unit 6	kana_hira
+ひ	hi	Unit 6	kana_hira
+ふ	fu	Unit 6	kana_hira
+へ	he	Unit 6	kana_hira
+ほ	ho	Unit 6	kana_hira
+ま	ma	Unit 7	kana_hira
+み	mi	Unit 7	kana_hira
+む	mu	Unit 7	kana_hira
+め	me	Unit 7	kana_hira
+も	mo	Unit 7	kana_hira
+や	ya	Unit 8	kana_hira
+ゆ	yu	Unit 8	kana_hira
+よ	yo	Unit 8	kana_hira
+ら	ra	Unit 9	kana_hira
+り	ri	Unit 9	kana_hira
+る	ru	Unit 9	kana_hira
+れ	re	Unit 9	kana_hira
+ろ	ro	Unit 9	kana_hira
+わ	wa	Unit 10	kana_hira
+を	o	Unit 10	kana_hira
+ん	n	Unit 10	kana_hira
+が	ga	Unit 11	kana_hira
+ぎ	gi	Unit 11	kana_hira
+ぐ	gu	Unit 11	kana_hira
+げ	ge	Unit 11	kana_hira
+ご	go	Unit 11	kana_hira
+ざ	za	Unit 12	kana_hira
+じ	ji	Unit 12	kana_hira
+ず	zu	Unit 12	kana_hira
+ぜ	ze	Unit 12	kana_hira
+ぞ	zo	Unit 12	kana_hira
+だ	da	Unit 13	kana_hira
+ぢ	ji	Unit 13	kana_hira
+づ	zu	Unit 13	kana_hira
+で	de	Unit 13	kana_hira
+ど	do	Unit 13	kana_hira
+ば	ba	Unit 14	kana_hira
+び	bi	Unit 14	kana_hira
+ぶ	bu	Unit 14	kana_hira
+べ	be	Unit 14	kana_hira
+ぼ	bo	Unit 14	kana_hira
+ぱ	pa	Unit 15	kana_hira
+ぴ	pi	Unit 15	kana_hira
+ぷ	pu	Unit 15	kana_hira
+ぺ	pe	Unit 15	kana_hira
+ぽ	po	Unit 15	kana_hira
+きゃ	kya	Unit 16	kana_hira
+きゅ	kyu	Unit 16	kana_hira
+きょ	kyo	Unit 16	kana_hira
+しゃ	sha	Unit 16	kana_hira
+しゅ	shu	Unit 16	kana_hira
+しょ	sho	Unit 16	kana_hira
+ちゃ	cha	Unit 16	kana_hira
+ちゅ	chu	Unit 16	kana_hira
+ちょ	cho	Unit 16	kana_hira
+にゃ	nya	Unit 17	kana_hira
+にゅ	nyu	Unit 17	kana_hira
+にょ	nyo	Unit 17	kana_hira
+ひゃ	hya	Unit 17	kana_hira
+ひゅ	hyu	Unit 17	kana_hira
+ひょ	hyo	Unit 17	kana_hira
+みゃ	mya	Unit 17	kana_hira
+みゅ	myu	Unit 17	kana_hira
+みょ	myo	Unit 17	kana_hira
+りゃ	rya	Unit 17	kana_hira
+りゅ	ryu	Unit 17	kana_hira
+りょ	ryo	Unit 17	kana_hira
+ぎゃ	gya	Unit 18	kana_hira
+ぎゅ	gyu	Unit 18	kana_hira
+ぎょ	gyo	Unit 18	kana_hira
+じゃ	ja	Unit 18	kana_hira
+じゅ	ju	Unit 18	kana_hira
+じょ	jo	Unit 18	kana_hira
+びゃ	bya	Unit 18	kana_hira
+びゅ	byu	Unit 18	kana_hira
+びょ	byo	Unit 18	kana_hira
+ぴゃ	pya	Unit 18	kana_hira
+ぴゅ	pyu	Unit 18	kana_hira
+ぴょ	pyo	Unit 18	kana_hira
+ア	a	Unit 21	kana_kata
+イ	i	Unit 21	kana_kata
+ウ	u	Unit 21	kana_kata
+エ	e	Unit 21	kana_kata
+オ	o	Unit 21	kana_kata
+カ	ka	Unit 21	kana_kata
+キ	ki	Unit 21	kana_kata
+ク	ku	Unit 21	kana_kata
+ケ	ke	Unit 21	kana_kata
+コ	ko	Unit 21	kana_kata
+サ	sa	Unit 22	kana_kata
+シ	shi	Unit 22	kana_kata
+ス	su	Unit 22	kana_kata
+セ	se	Unit 22	kana_kata
+ソ	so	Unit 22	kana_kata
+タ	ta	Unit 23	kana_kata
+チ	chi	Unit 23	kana_kata
+ツ	tsu	Unit 23	kana_kata
+テ	te	Unit 23	kana_kata
+ト	to	Unit 23	kana_kata
+ナ	na	Unit 24	kana_kata
+ニ	ni	Unit 24	kana_kata
+ヌ	nu	Unit 24	kana_kata
+ネ	ne	Unit 24	kana_kata
+ノ	no	Unit 24	kana_kata
+ハ	ha	Unit 25	kana_kata
+ヒ	hi	Unit 25	kana_kata
+フ	fu	Unit 25	kana_kata
+ヘ	he	Unit 25	kana_kata
+ホ	ho	Unit 25	kana_kata
+マ	ma	Unit 26	kana_kata
+ミ	mi	Unit 26	kana_kata
+ム	mu	Unit 26	kana_kata
+メ	me	Unit 26	kana_kata
+モ	mo	Unit 26	kana_kata
+ヤ	ya	Unit 27	kana_kata
+ユ	yu	Unit 27	kana_kata
+ヨ	yo	Unit 27	kana_kata
+ラ	ra	Unit 28	kana_kata
+リ	ri	Unit 28	kana_kata
+ル	ru	Unit 28	kana_kata
+レ	re	Unit 28	kana_kata
+ロ	ro	Unit 28	kana_kata
+ワ	wa	Unit 29	kana_kata
+ヲ	o	Unit 29	kana_kata
+ン	n	Unit 29	kana_kata
+ガ	ga	Unit 30	kana_kata
+ギ	gi	Unit 30	kana_kata
+グ	gu	Unit 30	kana_kata
+ゲ	ge	Unit 30	kana_kata
+ゴ	go	Unit 30	kana_kata
+ザ	za	Unit 31	kana_kata
+ジ	ji	Unit 31	kana_kata
+ズ	zu	Unit 31	kana_kata
+ゼ	ze	Unit 31	kana_kata
+ゾ	zo	Unit 31	kana_kata
+ダ	da	Unit 32	kana_kata
+ヂ	ji	Unit 32	kana_kata
+ヅ	zu	Unit 32	kana_kata
+デ	de	Unit 32	kana_kata
+ド	do	Unit 32	kana_kata
+バ	ba	Unit 33	kana_kata
+ビ	bi	Unit 33	kana_kata
+ブ	bu	Unit 33	kana_kata
+ベ	be	Unit 33	kana_kata
+ボ	bo	Unit 33	kana_kata
+パ	pa	Unit 34	kana_kata
+ピ	pi	Unit 34	kana_kata
+プ	pu	Unit 34	kana_kata
+ペ	pe	Unit 34	kana_kata
+ポ	po	Unit 34	kana_kata
+キャ	kya	Unit 35	kana_kata
+キュ	kyu	Unit 35	kana_kata
+キョ	kyo	Unit 35	kana_kata
+シャ	sha	Unit 35	kana_kata
+シュ	shu	Unit 35	kana_kata
+ショ	sho	Unit 35	kana_kata
+チャ	cha	Unit 35	kana_kata
+チュ	chu	Unit 35	kana_kata
+チョ	cho	Unit 35	kana_kata
+ニャ	nya	Unit 36	kana_kata
+ニュ	nyu	Unit 36	kana_kata
+ニョ	nyo	Unit 36	kana_kata
+ヒャ	hya	Unit 36	kana_kata
+ヒュ	hyu	Unit 36	kana_kata
+ヒョ	hyo	Unit 36	kana_kata
+ミャ	mya	Unit 36	kana_kata
+ミュ	myu	Unit 36	kana_kata
+ミョ	myo	Unit 36	kana_kata
+リャ	rya	Unit 36	kana_kata
+リュ	ryu	Unit 36	kana_kata
+リョ	ryo	Unit 36	kana_kata
+ギャ	gya	Unit 37	kana_kata
+ギュ	gyu	Unit 37	kana_kata
+ギョ	gyo	Unit 37	kana_kata
+ジャ	ja	Unit 37	kana_kata
+ジュ	ju	Unit 37	kana_kata
+ジョ	jo	Unit 37	kana_kata
+ビャ	bya	Unit 37	kana_kata
+ビュ	byu	Unit 37	kana_kata
+ビョ	byo	Unit 37	kana_kata
+ピャ	pya	Unit 37	kana_kata
+ピュ	pyu	Unit 37	kana_kata
+ピョ	pyo	Unit 37	kana_kata
+ティ	ti	Unit 39	kana_kata
+ディ	di	Unit 39	kana_kata
+ファ	fa	Unit 39	kana_kata
+フィ	fi	Unit 39	kana_kata
+フェ	fe	Unit 39	kana_kata
+フォ	fo	Unit 39	kana_kata
+ウィ	wi	Unit 39	kana_kata
+ウェ	we	Unit 39	kana_kata
+ウォ	wo	Unit 39	kana_kata
+シェ	she	Unit 39	kana_kata
+ジェ	je	Unit 39	kana_kata
+チェ	che	Unit 39	kana_kata
+あい	ai - love	Unit 1	words_hira
+いえ	ie - house; home	Unit 1	words_hira
+うえ	ue - top; above	Unit 1	words_hira
+あお	ao - blue	Unit 1	words_hira
+あう	au - to meet	Unit 1	words_hira
+いう	iu - to say	Unit 1	words_hira
+いいえ	iie - no	Unit 1	words_hira
+ええ	ee - yes (soft, polite)	Unit 1	words_hira
+かお	kao - face	Unit 2	words_hira
+あか	aka - red	Unit 2	words_hira
+あき	aki - autumn	Unit 2	words_hira
+いけ	ike - pond	Unit 2	words_hira
+こえ	koe - voice	Unit 2	words_hira
+ここ	koko - here	Unit 2	words_hira
+いく	iku - to go	Unit 2	words_hira
+かう	kau - to buy	Unit 2	words_hira
+すし	sushi - sushi	Unit 3	words_hira
+いす	isu - chair	Unit 3	words_hira
+うそ	uso - lie	Unit 3	words_hira
+あさ	asa - morning	Unit 3	words_hira
+かさ	kasa - umbrella	Unit 3	words_hira
+しお	shio - salt	Unit 3	words_hira
+すいか	suika - watermelon	Unit 3	words_hira
+いし	ishi - stone	Unit 3	words_hira
+たこ	tako - octopus	Unit 4	words_hira
+くち	kuchi - mouth	Unit 4	words_hira
+つき	tsuki - moon	Unit 4	words_hira
+うた	uta - song	Unit 4	words_hira
+たかい	takai - high; expensive	Unit 4	words_hira
+とけい	tokei - clock; watch	Unit 4	words_hira
+おとこ	otoko - man	Unit 4	words_hira
+ことし	kotoshi - this year	Unit 4	words_hira
+さかな	sakana - fish	Unit 5	words_hira
+なつ	natsu - summer	Unit 5	words_hira
+ねこ	neko - cat	Unit 5	words_hira
+いぬ	inu - dog	Unit 5	words_hira
+にく	niku - meat	Unit 5	words_hira
+くに	kuni - country	Unit 5	words_hira
+ぬの	nuno - cloth	Unit 5	words_hira
+おなか	onaka - stomach; belly	Unit 5	words_hira
+はな	hana - flower (also: nose)	Unit 6	words_hira
+ひと	hito - person	Unit 6	words_hira
+ふね	fune - boat; ship	Unit 6	words_hira
+はこ	hako - box	Unit 6	words_hira
+ほし	hoshi - star	Unit 6	words_hira
+はし	hashi - chopsticks (also: bridge)	Unit 6	words_hira
+へそ	heso - belly button	Unit 6	words_hira
+ふとい	futoi - thick; fat	Unit 6	words_hira
+まち	machi - town	Unit 7	words_hira
+みみ	mimi - ear	Unit 7	words_hira
+むし	mushi - insect; bug	Unit 7	words_hira
+め	me - eye	Unit 7	words_hira
+もも	momo - peach	Unit 7	words_hira
+あめ	ame - rain (also: candy)	Unit 7	words_hira
+みせ	mise - shop	Unit 7	words_hira
+くま	kuma - bear	Unit 7	words_hira
+やま	yama - mountain	Unit 8	words_hira
+ゆき	yuki - snow	Unit 8	words_hira
+ゆか	yuka - floor	Unit 8	words_hira
+ゆめ	yume - dream	Unit 8	words_hira
+やすみ	yasumi - rest; day off	Unit 8	words_hira
+やさい	yasai - vegetables	Unit 8	words_hira
+よこ	yoko - side; width	Unit 8	words_hira
+やくそく	yakusoku - promise	Unit 8	words_hira
+いろ	iro - color	Unit 9	words_hira
+さくら	sakura - cherry blossom	Unit 9	words_hira
+くるま	kuruma - car	Unit 9	words_hira
+とり	tori - bird	Unit 9	words_hira
+そら	sora - sky	Unit 9	words_hira
+はる	haru - spring	Unit 9	words_hira
+まくら	makura - pillow	Unit 9	words_hira
+ひる	hiru - daytime; noon	Unit 9	words_hira
+ほん	hon - book	Unit 10	words_hira
+みかん	mikan - mandarin orange	Unit 10	words_hira
+にほん	nihon - Japan	Unit 10	words_hira
+せんせい	sensei - teacher	Unit 10	words_hira
+わたし	watashi - I; me	Unit 10	words_hira
+かわ	kawa - river	Unit 10	words_hira
+おんな	onna - woman	Unit 10	words_hira
+あんしん	anshin - peace of mind	Unit 10	words_hira
+ごはん	gohan - cooked rice; meal	Unit 11	words_hira
+たまご	tamago - egg	Unit 11	words_hira
+かぎ	kagi - key	Unit 11	words_hira
+げんき	genki - healthy; energetic	Unit 11	words_hira
+えいが	eiga - movie	Unit 11	words_hira
+めがね	megane - glasses	Unit 11	words_hira
+ぎんこう	ginkou - bank	Unit 11	words_hira
+ごご	gogo - afternoon	Unit 11	words_hira
+かぜ	kaze - wind (also: a cold)	Unit 12	words_hira
+じかん	jikan - time	Unit 12	words_hira
+みず	mizu - water	Unit 12	words_hira
+ぞう	zou - elephant	Unit 12	words_hira
+しずか	shizuka - quiet	Unit 12	words_hira
+すずしい	suzushii - cool (weather)	Unit 12	words_hira
+かぞく	kazoku - family	Unit 12	words_hira
+じてん	jiten - dictionary	Unit 12	words_hira
+でんわ	denwa - telephone	Unit 13	words_hira
+まど	mado - window	Unit 13	words_hira
+ともだち	tomodachi - friend	Unit 13	words_hira
+だいどころ	daidokoro - kitchen	Unit 13	words_hira
+どうぞ	douzo - please (go ahead)	Unit 13	words_hira
+つづく	tsuzuku - to continue	Unit 13	words_hira
+はなぢ	hanaji - nosebleed	Unit 13	words_hira
+ひどい	hidoi - terrible; awful	Unit 13	words_hira
+ぶた	buta - pig	Unit 14	words_hira
+かばん	kaban - bag	Unit 14	words_hira
+たべる	taberu - to eat	Unit 14	words_hira
+しんぶん	shinbun - newspaper	Unit 14	words_hira
+おべんとう	obentou - boxed lunch	Unit 14	words_hira
+ぼうし	boushi - hat	Unit 14	words_hira
+てぶくろ	tebukuro - gloves	Unit 14	words_hira
+くび	kubi - neck	Unit 14	words_hira
+えんぴつ	enpitsu - pencil	Unit 15	words_hira
+さんぽ	sanpo - walk; stroll	Unit 15	words_hira
+てんぷら	tenpura - tempura	Unit 15	words_hira
+ぴかぴか	pikapika - shiny; sparkling	Unit 15	words_hira
+ぽかぽか	pokapoka - pleasantly warm	Unit 15	words_hira
+ぺらぺら	perapera - fluent	Unit 15	words_hira
+ぱちぱち	pachipachi - clapping; crackling	Unit 15	words_hira
+ぱくぱく	pakupaku - munching	Unit 15	words_hira
+おちゃ	ocha - tea	Unit 16	words_hira
+おきゃく	okyaku - guest; customer	Unit 16	words_hira
+しゃしん	shashin - photograph	Unit 16	words_hira
+しゅみ	shumi - hobby	Unit 16	words_hira
+しょくじ	shokuji - meal	Unit 16	words_hira
+きょう	kyou - today	Unit 16	words_hira
+きゅうり	kyuuri - cucumber	Unit 16	words_hira
+ちゅうい	chuui - caution; attention	Unit 16	words_hira
+りょうり	ryouri - cooking; dish	Unit 17	words_hira
+ひゃく	hyaku - hundred	Unit 17	words_hira
+りょこう	ryokou - trip	Unit 17	words_hira
+りゅう	ryuu - dragon	Unit 17	words_hira
+にゅういん	nyuuin - hospital stay	Unit 17	words_hira
+りゅうがく	ryuugaku - study abroad	Unit 17	words_hira
+おもちゃ	omocha - toy	Unit 17	words_hira
+にゅうしゃ	nyuusha - joining a company	Unit 17	words_hira
+びょういん	byouin - hospital	Unit 18	words_hira
+じゅう	juu - ten	Unit 18	words_hira
+じょうず	jouzu - skillful	Unit 18	words_hira
+ぎゅうにゅう	gyuunyuu - milk	Unit 18	words_hira
+じゅぎょう	jugyou - class; lesson	Unit 18	words_hira
+じゃがいも	jagaimo - potato	Unit 18	words_hira
+ぎょうざ	gyouza - gyoza dumplings	Unit 18	words_hira
+びょうき	byouki - illness	Unit 18	words_hira
+がっこう	gakkou - school	Unit 19	words_hira
+ざっし	zasshi - magazine	Unit 19	words_hira
+きっぷ	kippu - ticket	Unit 19	words_hira
+ちょっと	chotto - a little	Unit 19	words_hira
+ずっと	zutto - all the time; much (more)	Unit 19	words_hira
+いっしょ	issho - together	Unit 19	words_hira
+きって	kitte - postage stamp	Unit 19	words_hira
+まっすぐ	massugu - straight	Unit 19	words_hira
+ありがとう	arigatou - thank you	Unit 20	words_hira
+おはよう	ohayou - good morning	Unit 20	words_hira
+さようなら	sayounara - goodbye	Unit 20	words_hira
+すみません	sumimasen - excuse me; sorry	Unit 20	words_hira
+おいしい	oishii - delicious	Unit 20	words_hira
+おかあさん	okaasan - mother	Unit 20	words_hira
+ひらがな	hiragana - hiragana	Unit 20	words_hira
+ゆうびんきょく	yuubinkyoku - post office	Unit 20	words_hira
+ケーキ	keeki - cake	Unit 21	words_kata
+キー	kii - key	Unit 21	words_kata
+ココア	kokoa - cocoa	Unit 21	words_kata
+キウイ	kiui - kiwi fruit	Unit 21	words_kata
+エコ	eko - eco-friendly	Unit 21	words_kata
+ケア	kea - care	Unit 21	words_kata
+オーケー	ookee - okay	Unit 21	words_kata
+エコー	ekoo - echo	Unit 21	words_kata
+スキー	sukii - skiing	Unit 22	words_kata
+ソース	soosu - sauce	Unit 22	words_kata
+キス	kisu - kiss	Unit 22	words_kata
+シーソー	shiisoo - seesaw	Unit 22	words_kata
+コース	koosu - course	Unit 22	words_kata
+ケース	keesu - case; box	Unit 22	words_kata
+サーカス	saakasu - circus	Unit 22	words_kata
+エース	eesu - ace	Unit 22	words_kata
+テスト	tesuto - test	Unit 23	words_kata
+タクシー	takushii - taxi	Unit 23	words_kata
+ツアー	tsuaa - tour	Unit 23	words_kata
+テキスト	tekisuto - text; textbook	Unit 23	words_kata
+トースト	toosuto - toast	Unit 23	words_kata
+コート	kooto - coat	Unit 23	words_kata
+スーツ	suutsu - suit	Unit 23	words_kata
+ステーキ	suteeki - steak	Unit 23	words_kata
+ネクタイ	nekutai - necktie	Unit 24	words_kata
+ナース	naasu - nurse	Unit 24	words_kata
+ノート	nooto - notebook	Unit 24	words_kata
+テニス	tenisu - tennis	Unit 24	words_kata
+ツナ	tsuna - tuna	Unit 24	words_kata
+チーター	chiitaa - cheetah	Unit 24	words_kata
+カヌー	kanuu - canoe	Unit 24	words_kata
+トナカイ	tonakai - reindeer	Unit 24	words_kata
+コーヒー	koohii - coffee	Unit 25	words_kata
+ナイフ	naifu - knife	Unit 25	words_kata
+ハート	haato - heart	Unit 25	words_kata
+ヒーター	hiitaa - heater	Unit 25	words_kata
+ホース	hoosu - hose	Unit 25	words_kata
+ヘア	hea - hair	Unit 25	words_kata
+コーナー	koonaa - corner	Unit 25	words_kata
+ホスト	hosuto - host (of a party)	Unit 25	words_kata
+マスク	masuku - face mask	Unit 26	words_kata
+メモ	memo - memo; note	Unit 26	words_kata
+ミス	misu - mistake	Unit 26	words_kata
+ハム	hamu - ham	Unit 26	words_kata
+チーム	chiimu - team	Unit 26	words_kata
+トマト	tomato - tomato	Unit 26	words_kata
+マイク	maiku - microphone	Unit 26	words_kata
+タイム	taimu - time (in a race)	Unit 26	words_kata
+ユーモア	yuumoa - humor	Unit 27	words_kata
+ヨーヨー	yooyoo - yo-yo	Unit 27	words_kata
+タイヤ	taiya - tire	Unit 27	words_kata
+ヤシ	yashi - palm tree	Unit 27	words_kata
+スキヤキ	sukiyaki - sukiyaki	Unit 27	words_kata
+コヨーテ	koyoote - coyote	Unit 27	words_kata
+タオル	taoru - towel	Unit 28	words_kata
+ホテル	hoteru - hotel	Unit 28	words_kata
+ミルク	miruku - milk	Unit 28	words_kata
+ライス	raisu - cooked rice (Western style)	Unit 28	words_kata
+カレー	karee - curry	Unit 28	words_kata
+ヒーロー	hiiroo - hero	Unit 28	words_kata
+クーラー	kuuraa - air conditioner	Unit 28	words_kata
+コアラ	koara - koala	Unit 28	words_kata
+ライオン	raion - lion	Unit 29	words_kata
+レモン	remon - lemon	Unit 29	words_kata
+メロン	meron - melon	Unit 29	words_kata
+ワイン	wain - wine	Unit 29	words_kata
+アイロン	airon - clothes iron	Unit 29	words_kata
+リモコン	rimokon - remote control	Unit 29	words_kata
+トンネル	tonneru - tunnel	Unit 29	words_kata
+ワニ	wani - crocodile	Unit 29	words_kata
+ガス	gasu - gas	Unit 30	words_kata
+ゴール	gooru - goal	Unit 30	words_kata
+ギター	gitaa - guitar	Unit 30	words_kata
+ゲーム	geemu - game	Unit 30	words_kata
+ガム	gamu - chewing gum	Unit 30	words_kata
+ゲスト	gesuto - guest	Unit 30	words_kata
+グラス	gurasu - drinking glass	Unit 30	words_kata
+ガソリン	gasorin - gasoline	Unit 30	words_kata
+ゼロ	zero - zero	Unit 31	words_kata
+ジーンズ	jiinzu - jeans	Unit 31	words_kata
+ゾーン	zoon - zone	Unit 31	words_kata
+ゼリー	zerii - jelly	Unit 31	words_kata
+サイズ	saizu - size	Unit 31	words_kata
+ジム	jimu - gym	Unit 31	words_kata
+リズム	rizumu - rhythm	Unit 31	words_kata
+クイズ	kuizu - quiz	Unit 31	words_kata
+ドア	doa - door	Unit 32	words_kata
+ダンス	dansu - dance	Unit 32	words_kata
+デザート	dezaato - dessert	Unit 32	words_kata
+デート	deeto - date (romantic)	Unit 32	words_kata
+ドラマ	dorama - drama; TV drama	Unit 32	words_kata
+メダル	medaru - medal	Unit 32	words_kata
+カード	kaado - card	Unit 32	words_kata
+ハンドル	handoru - steering wheel; handle	Unit 32	words_kata
+バス	basu - bus	Unit 33	words_kata
+ボール	booru - ball	Unit 33	words_kata
+ビル	biru - building	Unit 33	words_kata
+ボタン	botan - button	Unit 33	words_kata
+バナナ	banana - banana	Unit 33	words_kata
+ビデオ	bideo - video	Unit 33	words_kata
+テーブル	teeburu - table	Unit 33	words_kata
+バター	bataa - butter	Unit 33	words_kata
+パン	pan - bread	Unit 34	words_kata
+ペン	pen - pen	Unit 34	words_kata
+ピアノ	piano - piano	Unit 34	words_kata
+ポスト	posuto - mailbox	Unit 34	words_kata
+スープ	suupu - soup	Unit 34	words_kata
+プール	puuru - swimming pool	Unit 34	words_kata
+ピザ	piza - pizza	Unit 34	words_kata
+プレゼント	purezento - present; gift	Unit 34	words_kata
+シャツ	shatsu - shirt	Unit 35	words_kata
+シャワー	shawaa - shower	Unit 35	words_kata
+キャンプ	kyanpu - camping	Unit 35	words_kata
+キャラメル	kyarameru - caramel	Unit 35	words_kata
+チャンス	chansu - chance	Unit 35	words_kata
+ショー	shoo - show	Unit 35	words_kata
+シャンプー	shanpuu - shampoo	Unit 35	words_kata
+チャンネル	channeru - channel	Unit 35	words_kata
+ニュース	nyuusu - news	Unit 36	words_kata
+メニュー	menyuu - menu	Unit 36	words_kata
+ニュアンス	nyuansu - nuance	Unit 36	words_kata
+ミュージカル	myuujikaru - musical	Unit 36	words_kata
+ヒューズ	hyuuzu - fuse	Unit 36	words_kata
+ヒューマン	hyuuman - human; humane	Unit 36	words_kata
+マニュアル	manyuaru - manual; instructions	Unit 36	words_kata
+ニュートラル	nyuutoraru - neutral	Unit 36	words_kata
+ジャム	jamu - jam	Unit 37	words_kata
+ジュース	juusu - juice	Unit 37	words_kata
+ジャズ	jazu - jazz	Unit 37	words_kata
+ジャンプ	janpu - jump	Unit 37	words_kata
+ギャグ	gyagu - gag (comic bit)	Unit 37	words_kata
+ジョーク	jooku - joke	Unit 37	words_kata
+ジュニア	junia - junior	Unit 37	words_kata
+ジャングル	janguru - jungle	Unit 37	words_kata
+ベッド	beddo - bed	Unit 38	words_kata
+コップ	koppu - cup; glass	Unit 38	words_kata
+サッカー	sakkaa - soccer	Unit 38	words_kata
+バッグ	baggu - bag	Unit 38	words_kata
+チケット	chiketto - ticket	Unit 38	words_kata
+キッチン	kitchin - kitchen	Unit 38	words_kata
+ポケット	poketto - pocket	Unit 38	words_kata
+ラケット	raketto - racket	Unit 38	words_kata
+リュック	ryukku - backpack	Unit 38	words_kata
+パーティー	paatii - party	Unit 39	words_kata
+ディスク	disuku - disc; disk	Unit 39	words_kata
+ファン	fan - fan (supporter; also a machine fan)	Unit 39	words_kata
+フォーク	fooku - fork	Unit 39	words_kata
+フィルム	firumu - film	Unit 39	words_kata
+ウェブ	webu - the web	Unit 39	words_kata
+シェフ	shefu - chef	Unit 39	words_kata
+チェック	chekku - check	Unit 39	words_kata
+アイスクリーム	aisukuriimu - ice cream	Unit 40	words_kata
+コンピューター	konpyuutaa - computer	Unit 40	words_kata
+スーパー	suupaa - supermarket	Unit 40	words_kata
+エレベーター	erebeetaa - elevator	Unit 40	words_kata
+テレビ	terebi - television	Unit 40	words_kata
+ラジオ	rajio - radio	Unit 40	words_kata
+レストラン	resutoran - restaurant	Unit 40	words_kata
+カメラ	kamera - camera	Unit 40	words_kata
+ハンバーガー	hanbaagaa - hamburger	Unit 40	words_kata
